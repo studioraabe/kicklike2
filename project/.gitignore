@@ -1,0 +1,28 @@
+# Godot 4+ generierte Dateien
+.godot/
+*.translation
+
+# Export-Output (kommt später wenn wir builden)
+export.cfg
+export_presets.cfg
+exports/
+build/
+
+# Mono / .NET (falls wir doch mal C# einbauen)
+.mono/
+data_*/
+mono_crash.*.json
+
+# IDE-Kram
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-Kram
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / Temp
+*.log
+*.tmp
